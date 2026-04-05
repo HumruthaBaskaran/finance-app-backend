@@ -199,6 +199,23 @@ Provides:
 
 ---
 
+## 📬 Postman Collection
+
+You can test all APIs using the provided Postman collection:
+
+1. Import the file: `Finance_API.postman_collection.json`
+2. Set the `base_url` variable:
+   - Local: http://127.0.0.1:8000/api
+   - Deployed: https://your-app.onrender.com/api
+3. Authenticate:
+   - Use the **Login API**
+   - Copy the access token
+   - Set it as `token` in Postman
+
+All endpoints are pre-configured for easy testing.
+## Postman Collection Link: 
+https://www.postman.com/msdcoolcap07-5034449/finance-app-backend-django/collection/52974602-2ed3095f-3719-44ff-9123-1d5cf3107bbb?action=share&source=copy-link&creator=52974602
+
 ## 🧪 Running the Project
 
 ### 1. Clone Repository
